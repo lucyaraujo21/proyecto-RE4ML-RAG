@@ -1,0 +1,52 @@
+Consulta: ¿Qué evidencia proporciona P086 sobre la gestión de cambios de requisitos?
+Pregunta: 
+Recuperando evidencia documental...
+
+Documento seleccionado: P086.pdf
+
+Fragmentos recuperados: 5
+Generando respuesta mediante Qwen...
+
+============================================================
+RESPUESTA DEL SISTEMA RAG
+============================================================
+A. Dominio de los documentos recuperados.
+
+Los documentos recuperados se centran en el desarrollo y pruebas de sistemas de conducción autónoma, con un enfoque en la generación de pruebas basada en requisitos y la robustez de los sistemas. No se encuentra evidencia directa de la gestión de cambios de requisitos en estos fragmentos.
+
+B. Evidencia por actividad de Ingeniería de Requisitos.
+
+1. **Elicitación**: No se observa evidencia directa de la identificación de necesidades, objetivos o restricciones específicas en relación con la gestión de cambios de requisitos.
+
+2. **Análisis**: No se identifica un análisis explícito de los requisitos existentes o la necesidad de cambios en ellos.
+
+3. **Especificación**: Se menciona la especificación de requisitos, como la necesidad de que el sistema no tenga un "punto de fallo único", pero no se discute la gestión de cambios de estos requisitos.
+
+4. **Validación**: Se describe la validación de los requisitos a través de pruebas, pero no se menciona la gestión de cambios de estos requisitos durante el proceso de validación.
+
+5. **Gestión**: No se encuentra evidencia directa de la gestión de cambios de requisitos, incluyendo control de cambios, trazabilidad y mantenimiento de requisitos.
+
+C. Desafíos identificados explícitamente.
+
+No se identifican desafíos explícitamente relacionados con la gestión de cambios de requisitos en los fragmentos proporcionados.
+
+D. Adaptaciones o soluciones relacionadas.
+
+No se identifican adaptaciones o soluciones específicas para la gestión de cambios de requisitos en los fragmentos proporcionados.
+
+E. Limitaciones e inferencias.
+
+1. **Limitaciones**: Los fragmentos proporcionados no abordan la gestión de cambios de requisitos, lo que limita la capacidad de realizar un análisis exhaustivo de esta actividad de Ingeniería de Requisitos.
+   
+2. **Inferencias**: Se infiere que la gestión de cambios de requisitos no es un tema central en el documento, lo que sugiere que el enfoque principal está en la generación de pruebas y la robustez del sistema.
+
+F. Conclusión respecto a la pregunta.
+
+No se proporciona evidencia directa de la gestión de cambios de requisitos en el documento P086. Los fragmentos enfocan principalmente en la especificación y validación de requisitos, así como en la generación de pruebas, pero no discuten la gestión de cambios de estos requisitos.
+
+FUENTES RECUPERADAS
+[F1] P086.pdf | Página PDF: 13 | Similitud: 0.4844
+[F2] P086.pdf | Página PDF: 15 | Similitud: 0.4672
+[F3] P086.pdf | Página PDF: 1 | Similitud: 0.4541
+[F4] P086.pdf | Página PDF: 13 | Similitud: 0.4418
+[F5] P086.pdf | Página PDF: 8 | Similitud: 0.4405

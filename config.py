@@ -1,0 +1,14 @@
+OLLAMA_URL = "http://localhost:11434"
+QDRANT_URL = "http://localhost:6333"
+
+EMBEDDING_MODEL = "bge-m3"
+LLM_MODEL = "qwen2.5:7b-instruct-q4_K_M"
+
+COLLECTION_NAME = "re4ml_papers_v2"
+
+VECTOR_SIZE = 1024
+CHUNK_SIZE = 200
+CHUNK_OVERLAP = 40
+TOP_K = 5
+CANDIDATE_K = 20
+MAX_PER_DOCUMENT = 3

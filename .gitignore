@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Metadatos de macOS
+.DS_Store
+**/.DS_Store
+
+# Variables de entorno y secretos
+.env
+.env.*
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Artículos PDF en data/papers/ (excluidos por peso y posibles derechos de autor;
+# elimina o comenta la siguiente línea si deseas subirlos a un repositorio privado)
+data/papers/*.pdf

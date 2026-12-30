@@ -1,0 +1,51 @@
+Consulta: ¿Qué lenguaje de especificación de requisitos utiliza P086?
+Pregunta: 
+Recuperando evidencia documental...
+
+Documento seleccionado: P086.pdf
+
+Fragmentos recuperados: 5
+Generando respuesta mediante Qwen...
+
+============================================================
+RESPUESTA DEL SISTEMA RAG
+============================================================
+A. Dominio de los documentos recuperados.
+
+El documento P086.pdf se centra en el desarrollo de un marco de prueba para vehículos autónomos que incorporan componentes de aprendizaje automático (ML). El documento explora la utilización de lógica temporal de señales (STL) como un lenguaje de especificación de requisitos para el desarrollo de sistemas de conducción autónoma.
+
+B. Evidencia por actividad de Ingeniería de Requisitos asociada.
+
+1. **Elicitación**: No se proporciona información específica sobre la identificación de necesidades, objetivos y restricciones en el fragmento proporcionado.
+
+2. **Análisis**: Se menciona el uso de STL como un lenguaje de especificación de requisitos, lo que implica la interpretación, negociación y refinamiento de requisitos.
+
+3. **Especificación**: Se indica explícitamente el uso de STL como un lenguaje de especificación de requisitos.
+
+4. **Validación**: No se proporciona información específica sobre la evaluación de la adecuación de los requisitos a las necesidades de los stakeholders.
+
+5. **Gestión**: No se proporciona información específica sobre el control de cambios, trazabilidad y mantenimiento de requisitos.
+
+C. Desafíos identificados explícitamente.
+
+No se identifican desafíos explícitamente en el fragmento proporcionado.
+
+D. Adaptaciones o soluciones relacionadas.
+
+Se propone el uso de STL como un lenguaje de especificación de requisitos, lo que permite la evaluación de casos de prueba contra fórmulas STL y la identificación automática de casos de prueba que no satisfacen los requisitos. Esto representa una adaptación para el desarrollo de sistemas de conducción autónoma que incorporan componentes de ML.
+
+E. Limitaciones e inferencias.
+
+1. **Limitaciones**: El documento no proporciona detalles sobre la implementación específica de STL o cómo se integra con otros componentes del sistema.
+2. **Inferencias**: Se infiere que el uso de STL puede facilitar la especificación y validación de requisitos para sistemas de conducción autónoma, pero no se proporciona evidencia sobre la eficacia o los desafíos específicos de esta abordaje.
+
+F. Conclusión respecto a la pregunta.
+
+El documento P086.pdf utiliza STL (Lógica Temporal de Señales) como el lenguaje de especificación de requisitos para el desarrollo de sistemas de conducción autónoma que incorporan componentes de aprendizaje automático.
+
+FUENTES RECUPERADAS
+[F1] P086.pdf | Página PDF: 13 | Similitud: 0.4475
+[F2] P086.pdf | Página PDF: 14 | Similitud: 0.4170
+[F3] P086.pdf | Página PDF: 1 | Similitud: 0.4158
+[F4] P086.pdf | Página PDF: 15 | Similitud: 0.4135
+[F5] P086.pdf | Página PDF: 3 | Similitud: 0.3979

@@ -1,0 +1,43 @@
+Consulta: ¿Cómo relaciona P086 los requisitos con la generación de pruebas?
+Pregunta: 
+Recuperando evidencia documental...
+
+Distribución de fuentes seleccionadas:
+P086.pdf: 3 fragmentos
+P006.pdf: 2 fragmentos
+Total de fragmentos seleccionados: 5
+Generando respuesta mediante Qwen...
+
+============================================================
+RESPUESTA DEL SISTEMA RAG
+============================================================
+A. Dominio de los estudios recuperados.
+
+El dominio de los estudios recuperados se centra en la ingeniería de requisitos para sistemas de vehículos autónomos (AV) que incluyen componentes de Machine Learning (ML).
+
+B. Evidencia directa sobre RE4ML.
+
+[F1] y [F3] proporcionan evidencia directa sobre la relación entre los requisitos y la generación de pruebas en el contexto de AV con componentes de ML.
+
+- [F1]: "Our framework evaluates test cases against the STL formulae and additionally uses the requirements to automatically identify test cases that fail to satisfy the requirements. One of the key features of our tool is the support for machine learning (ML) components in the system design, such as deep neural networks." (Nuestro marco evalúa los casos de prueba contra las fórmulas de lógica temporal de señales (STL) y, además, utiliza los requisitos para identificar automáticamente los casos de prueba que no satisfacen los requisitos. Una de las características clave de nuestra herramienta es el soporte para componentes de aprendizaje automático (ML) en el diseño del sistema, como las redes neuronales profundas.)
+
+- [F3]: "The framework allows evaluation of the control algorithms, including the ML components, and it also includes models of CCD camera, lidar, and radar sensors, as well as the vehicle environment." (El marco permite la evaluación de los algoritmos de control, incluyendo los componentes de ML, y también incluye modelos de cámaras CCD, lidar y radar, así como el entorno del vehículo.)
+
+C. Evidencia indirecta o potencialmente aplicable.
+
+No se identificó evidencia indirecta o potencialmente aplicable en los fragmentos proporcionados.
+
+D. Limitaciones de la evidencia.
+
+La evidencia proporcionada se centra en la evaluación de los algoritmos de control y la identificación de casos de prueba que no satisfacen los requisitos, pero no se proporciona información detallada sobre el proceso de generación de pruebas a partir de los requisitos.
+
+E. Conclusión respecto a la pregunta.
+
+Los fragmentos [F1] y [F3] de P086 establecen una relación clara entre los requisitos y la generación de pruebas para sistemas de AV con componentes de ML. El marco de trabajo propuesto evalúa los casos de prueba contra los requisitos y utiliza los requisitos para identificar automáticamente los casos de prueba que no satisfacen los requisitos, lo que implica un proceso de generación de pruebas basado en los requisitos.
+
+FUENTES RECUPERADAS
+[F1] P086.pdf | Página PDF: 3 | Similitud: 0.5043
+[F2] P086.pdf | Página PDF: 13 | Similitud: 0.4974
+[F3] P086.pdf | Página PDF: 1 | Similitud: 0.4947
+[F4] P006.pdf | Página PDF: 3 | Similitud: 0.4694
+[F5] P006.pdf | Página PDF: 3 | Similitud: 0.4610

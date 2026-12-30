@@ -1,0 +1,51 @@
+Consulta: ¿Cómo relaciona P086 los requisitos con la generación de pruebas?
+Pregunta: 
+Recuperando evidencia documental...
+
+Distribución de fuentes seleccionadas:
+P086.pdf: 3 fragmentos
+P006.pdf: 2 fragmentos
+Total de fragmentos seleccionados: 5
+Generando respuesta mediante Qwen...
+
+============================================================
+RESPUESTA DEL SISTEMA RAG
+============================================================
+A. Dominio de los documentos recuperados.
+
+El documento P086.pdf se centra en la generación de pruebas para vehículos autónomos que incorporan componentes de aprendizaje automático (ML). El documento explora cómo los requisitos pueden ser utilizados para la generación de pruebas, destacando la importancia de la ingeniería de requisitos en este contexto.
+
+B. Evidencia por actividad de Ingeniería de Requisitos.
+
+1. **Elicitación**: [F1] y [F3] mencionan la importancia de los requisitos en el desarrollo de pruebas, sugiriendo que la identificación de necesidades y objetivos es crucial para la generación de pruebas efectivas. [F3] destaca la utilización de un lenguaje de requisitos preciso y ambiguo, como la lógica temporal de señales (STL), para definir los requisitos.
+
+2. **Análisis**: [F3] y [F1] indican que los requisitos deben ser interpretados, negociados y refinados para asegurar que se ajusten a las necesidades de los stakeholders. [F1] menciona que los requisitos deben ser utilizados para generar pruebas, lo que implica un análisis profundo de los requisitos.
+
+3. **Especificación**: [F3] y [F1] sugieren que los requisitos deben ser representados de manera textual, estructurada o formal, lo que es crucial para la generación de pruebas. [F3] menciona la utilización de diagramas de casos de uso y la documentación de requisitos.
+
+4. **Validación**: [F1] y [F3] indican que los requisitos deben ser evaluados para asegurar que se ajusten a las necesidades de los stakeholders. [F1] menciona la importancia de la verificación del cumplimiento de requisitos mediante pruebas, lo que implica una validación de los requisitos.
+
+5. **Gestión**: [F1] y [F3] no proporcionan detalles específicos sobre la gestión de cambios, trazabilidad y mantenimiento de requisitos, pero se infiere que estos aspectos son importantes para la generación de pruebas.
+
+C. Desafíos identificados explícitamente.
+
+El documento no menciona explícitamente desafíos relacionados con la relación entre los requisitos y la generación de pruebas. Sin embargo, se sugiere que el desafío de ignorar o simplificar modelos de sensores puede afectar la precisión de las pruebas.
+
+D. Adaptaciones o soluciones relacionadas.
+
+El documento propone la utilización de técnicas de prueba basadas en modelos, como los arrays de cubierta, para generar pruebas que se alineen con los requisitos. [F2] describe un método de falsificación robusta que utiliza técnicas de optimización global para generar pruebas que satisfagan los requisitos.
+
+E. Limitaciones e inferencias.
+
+El documento no proporciona una descripción completa de las limitaciones del enfoque propuesto. Se infiere que la simplificación de modelos de sensores puede ser un desafío importante, ya que puede afectar la precisión de las pruebas.
+
+F. Conclusión respecto a la pregunta.
+
+El documento P086.pdf relaciona los requisitos con la generación de pruebas a través de un enfoque de ingeniería de requisitos que utiliza técnicas precisas y ambigüas para definir los requisitos. Estos requisitos se utilizan para generar pruebas que se alineen con las necesidades de los stakeholders, lo que implica un ciclo de ingeniería de requisitos que incluye la identificación, análisis, especificación, validación y gestión de los requisitos.
+
+FUENTES RECUPERADAS
+[F1] P086.pdf | Página PDF: 3 | Similitud: 0.5043
+[F2] P086.pdf | Página PDF: 13 | Similitud: 0.4974
+[F3] P086.pdf | Página PDF: 1 | Similitud: 0.4947
+[F4] P006.pdf | Página PDF: 3 | Similitud: 0.4694
+[F5] P006.pdf | Página PDF: 3 | Similitud: 0.4610

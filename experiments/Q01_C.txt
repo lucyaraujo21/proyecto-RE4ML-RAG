@@ -1,0 +1,38 @@
+Pregunta: 
+Recuperando evidencia documental...
+
+Distribución de fuentes seleccionadas:
+P086.pdf: 2 fragmentos
+P006.pdf: 3 fragmentos
+Total de fragmentos seleccionados: 5
+Generando respuesta mediante Qwen...
+
+============================================================
+RESPUESTA DEL SISTEMA RAG
+============================================================
+A. Dominio de los estudios recuperados.
+
+- El dominio de los estudios recuperados se centra en el desarrollo de sistemas con componentes de Machine Learning, específicamente en el contexto de vehículos autónomos.
+
+B. Evidencia directa sobre RE4ML.
+
+- No se encuentra evidencia directa que indique el uso de un lenguaje de especificación de requisitos en el estudio P086. El documento se centra en la presentación de un marco de pruebas que utiliza signal temporal logic (STL) para evaluar test cases, pero no se menciona explícitamente un lenguaje de especificación de requisitos.
+
+C. Evidencia indirecta o potencialmente aplicable.
+
+- No se encuentra evidencia indirecta o potencialmente aplicable en el fragmento proporcionado que indique el uso de un lenguaje de especificación de requisitos.
+
+D. Limitaciones de la evidencia.
+
+- El fragmento proporcionado no contiene información suficiente para determinar el uso de un lenguaje de especificación de requisitos en el estudio P086.
+
+E. Conclusión respecto a la pregunta.
+
+- No existe evidencia directa en el estudio P086 que indique el uso de un lenguaje de especificación de requisitos. El documento se centra en la presentación de un marco de pruebas que utiliza STL para evaluar test cases, pero no se menciona explícitamente un lenguaje de especificación de requisitos.
+
+FUENTES RECUPERADAS
+[F1] P086.pdf | Página PDF: 13 | Similitud: 0.4920
+[F2] P006.pdf | Página PDF: 3 | Similitud: 0.4865
+[F3] P006.pdf | Página PDF: 2 | Similitud: 0.4716
+[F4] P006.pdf | Página PDF: 2 | Similitud: 0.4712
+[F5] P086.pdf | Página PDF: 1 | Similitud: 0.4706

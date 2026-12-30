@@ -1,0 +1,50 @@
+Pregunta: 
+Recuperando evidencia documental...
+
+Distribución de fuentes seleccionadas:
+P086.pdf: 2 fragmentos
+P006.pdf: 3 fragmentos
+Total de fragmentos seleccionados: 5
+Generando respuesta mediante Qwen...
+
+============================================================
+RESPUESTA DEL SISTEMA RAG
+============================================================
+A. Dominio de los documentos recuperados.
+
+El documento P086.pdf se centra en el desarrollo de sistemas de vehículos autónomos con componentes de aprendizaje automático (ML), utilizando un enfoque de ingeniería de requisitos para la generación de pruebas. El documento explora la utilización de un lenguaje de especificación de requisitos en el contexto de la verificación y validación de sistemas autónomos.
+
+B. Evidencia por actividad de Ingeniería de Requisitos.
+
+1. **Elicitación**: No se proporciona información específica sobre la identificación de necesidades, objetivos y restricciones en este fragmento.
+
+2. **Análisis**: No se detalla el proceso de interpretación, negociación y refinamiento de requisitos.
+
+3. **Especificación**: El fragmento [F5] menciona el uso de un lenguaje de especificación de requisitos, que es Signal Temporal Logic (STL).
+
+4. **Validación**: Se describe la evaluación de test cases contra fórmulas STL y la identificación automática de test cases que no satisfacen los requisitos.
+
+5. **Gestión**: No se proporciona información sobre el control de cambios, trazabilidad y mantenimiento de requisitos.
+
+C. Desafíos identificados explícitamente.
+
+No se identifican desafíos explícitamente en este fragmento.
+
+D. Adaptaciones o soluciones relacionadas.
+
+El documento propone el uso de STL como un lenguaje de especificación de requisitos para la generación de pruebas en sistemas autónomos con componentes ML.
+
+E. Limitaciones e inferencias.
+
+El documento no proporciona detalles sobre la implementación específica de STL o cómo se integra con otros componentes del sistema. Además, no se discute la validación de los requisitos en el contexto de la ingeniería de requisitos de sistemas con ML.
+
+F. Conclusión respecto a la pregunta.
+
+El estudio P086 utiliza Signal Temporal Logic (STL) como lenguaje de especificación de requisitos. Su finalidad es proporcionar un marco de trabajo para la generación de pruebas que evalúe la satisfacción de los requisitos en sistemas autónomos con componentes de aprendizaje automático, lo que contribuye a la verificación y validación de estos sistemas complejos.
+
+FUENTES RECUPERADAS
+[F1] P086.pdf | Página PDF: 13 | Similitud: 0.4920
+[F2] P006.pdf | Página PDF: 3 | Similitud: 0.4865
+[F3] P006.pdf | Página PDF: 2 | Similitud: 0.4716
+[F4] P006.pdf | Página PDF: 2 | Similitud: 0.4712
+[F5] P086.pdf | Página PDF: 1 | Similitud: 0.4706

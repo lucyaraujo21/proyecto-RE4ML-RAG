@@ -1,0 +1,55 @@
+Consulta: ¿Qué componentes de Machine Learning se mencionan en el estudio P086?
+Pregunta: 
+Recuperando evidencia documental...
+
+Distribución de fuentes seleccionadas:
+P086.pdf: 3 fragmentos
+P006.pdf: 2 fragmentos
+Total de fragmentos seleccionados: 5
+Generando respuesta mediante Qwen...
+
+============================================================
+RESPUESTA DEL SISTEMA RAG
+============================================================
+A. Dominio de los documentos recuperados.
+
+El documento P086.pdf se centra en el análisis y verificación de sistemas con componentes de Machine Learning (ML), específicamente en el contexto de sistemas de conducción autónoma. El documento discute la complejidad y dificultades asociadas con el análisis de sistemas que incorporan ML, destacando la importancia de la ingeniería de requisitos en este contexto.
+
+B. Evidencia por actividad de Ingeniería de Requisitos.
+
+1. **Elicitación**: No se menciona explícitamente la identificación de necesidades, objetivos y restricciones en el documento. Sin embargo, se sugiere que la necesidad de análisis y verificación de sistemas con ML es un requisito implícito.
+
+2. **Análisis**: Se discute la dificultad de caracterizar el comportamiento de los componentes ML debido a la complejidad y la incertidumbre en cómo estos componentes generalizan. Esto implica un análisis de los requisitos existentes y la necesidad de desarrollar nuevos métodos de análisis y verificación.
+
+3. **Especificación**: No se proporciona información sobre la representación formal de requisitos, pero se sugiere la necesidad de desarrollar nuevas metodologías para el análisis y verificación de sistemas con ML.
+
+4. **Validación**: Se menciona la importancia de las pruebas y verificaciones, como los enfoques de prueba adversarial, para evaluar la adecuación de los requisitos a las necesidades de los stakeholders.
+
+5. **Gestión**: No se discute explícitamente la gestión de cambios, trazabilidad y mantenimiento de requisitos, pero se sugiere la necesidad de desarrollar nuevas prácticas para manejar los requisitos de sistemas con ML.
+
+C. Desafíos identificados explícitamente.
+
+- La dificultad en caracterizar el comportamiento de los componentes ML debido a la complejidad y la incertidumbre en cómo estos componentes generalizan.
+- La falta de métodos de análisis y verificación adecuados para sistemas con ML.
+- La necesidad de desarrollar nuevas metodologías para el análisis y verificación de sistemas con ML.
+
+D. Adaptaciones o soluciones relacionadas.
+
+- Se sugiere la necesidad de desarrollar nuevas metodologías para el análisis y verificación de sistemas con ML.
+- Se menciona la importancia de los enfoques de prueba adversarial para evaluar la robustez de los sistemas con ML.
+
+E. Limitaciones e inferencias.
+
+- El documento se centra en el análisis y verificación de sistemas con ML, pero no proporciona información sobre la especificación y validación de requisitos.
+- La falta de información sobre la gestión de requisitos sugiere que este aspecto podría ser un área de mejora en futuros estudios.
+
+F. Conclusión respecto a la pregunta.
+
+En el documento P086.pdf, se mencionan componentes de Machine Learning, específicamente redes neuronales (DNNs) como AlexNet, que se utilizan para la clasificación de imágenes. Estos componentes son problemáticos desde el punto de vista del análisis debido a la dificultad en caracterizar su comportamiento y la necesidad de desarrollar nuevas metodologías para su análisis y verificación.
+
+FUENTES RECUPERADAS
+[F1] P086.pdf | Página PDF: 2 | Similitud: 0.5256
+[F2] P086.pdf | Página PDF: 1 | Similitud: 0.5061
+[F3] P086.pdf | Página PDF: 16 | Similitud: 0.5057
+[F4] P006.pdf | Página PDF: 4 | Similitud: 0.4869
+[F5] P006.pdf | Página PDF: 7 | Similitud: 0.4752
